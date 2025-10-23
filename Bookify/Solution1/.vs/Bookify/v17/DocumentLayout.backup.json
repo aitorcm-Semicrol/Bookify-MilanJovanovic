@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\aitorcm\\source\\repos\\aitorcm-Semicrol\\Bookify-MilanJovanovic\\Bookify\\Solution1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3BDFD744-8CF9-45BC-829C-DD85FAB986DC}|Bookify.Domain\\Bookify.Domain.csproj|c:\\users\\aitorcm\\source\\repos\\aitorcm-semicrol\\bookify-milanjovanovic\\bookify\\solution1\\bookify.domain\\apartments\\apartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BDFD744-8CF9-45BC-829C-DD85FAB986DC}|Bookify.Domain\\Bookify.Domain.csproj|solutionrelative:bookify.domain\\apartments\\apartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BDFD744-8CF9-45BC-829C-DD85FAB986DC}|Bookify.Domain\\Bookify.Domain.csproj|c:\\users\\aitorcm\\source\\repos\\aitorcm-semicrol\\bookify-milanjovanovic\\bookify\\solution1\\bookify.domain\\abstraction\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BDFD744-8CF9-45BC-829C-DD85FAB986DC}|Bookify.Domain\\Bookify.Domain.csproj|solutionrelative:bookify.domain\\abstraction\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3BDFD744-8CF9-45BC-829C-DD85FAB986DC}|Bookify.Domain\\Bookify.Domain.csproj|c:\\users\\aitorcm\\source\\repos\\aitorcm-semicrol\\bookify-milanjovanovic\\bookify\\solution1\\bookify.domain\\apartments\\description.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3BDFD744-8CF9-45BC-829C-DD85FAB986DC}|Bookify.Domain\\Bookify.Domain.csproj|solutionrelative:bookify.domain\\apartments\\description.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,16 +19,8 @@
       "RelativeMoniker": "D:0:0:{3BDFD744-8CF9-45BC-829C-DD85FAB986DC}|Bookify.Domain\\Bookify.Domain.csproj|solutionrelative:bookify.domain\\apartments\\name.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3BDFD744-8CF9-45BC-829C-DD85FAB986DC}|Bookify.Domain\\Bookify.Domain.csproj|c:\\users\\aitorcm\\source\\repos\\aitorcm-semicrol\\bookify-milanjovanovic\\bookify\\solution1\\bookify.domain\\apartments\\apartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3BDFD744-8CF9-45BC-829C-DD85FAB986DC}|Bookify.Domain\\Bookify.Domain.csproj|solutionrelative:bookify.domain\\apartments\\apartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3BDFD744-8CF9-45BC-829C-DD85FAB986DC}|Bookify.Domain\\Bookify.Domain.csproj|c:\\users\\aitorcm\\source\\repos\\aitorcm-semicrol\\bookify-milanjovanovic\\bookify\\solution1\\bookify.domain\\apartments\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3BDFD744-8CF9-45BC-829C-DD85FAB986DC}|Bookify.Domain\\Bookify.Domain.csproj|solutionrelative:bookify.domain\\apartments\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3BDFD744-8CF9-45BC-829C-DD85FAB986DC}|Bookify.Domain\\Bookify.Domain.csproj|c:\\users\\aitorcm\\source\\repos\\aitorcm-semicrol\\bookify-milanjovanovic\\bookify\\solution1\\bookify.domain\\abstraction\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3BDFD744-8CF9-45BC-829C-DD85FAB986DC}|Bookify.Domain\\Bookify.Domain.csproj|solutionrelative:bookify.domain\\abstraction\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3BDFD744-8CF9-45BC-829C-DD85FAB986DC}|Bookify.Domain\\Bookify.Domain.csproj|c:\\users\\aitorcm\\source\\repos\\aitorcm-semicrol\\bookify-milanjovanovic\\bookify\\solution1\\bookify.domain\\apartments\\amenity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -34,11 +34,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 320,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Description.cs",
               "DocumentMoniker": "C:\\Users\\aitorcm\\source\\repos\\aitorcm-Semicrol\\Bookify-MilanJovanovic\\Bookify\\Solution1\\Bookify.Domain\\Apartments\\Description.cs",
               "RelativeDocumentMoniker": "Bookify.Domain\\Apartments\\Description.cs",
@@ -51,7 +51,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Name.cs",
               "DocumentMoniker": "C:\\Users\\aitorcm\\source\\repos\\aitorcm-Semicrol\\Bookify-MilanJovanovic\\Bookify\\Solution1\\Bookify.Domain\\Apartments\\Name.cs",
               "RelativeDocumentMoniker": "Bookify.Domain\\Apartments\\Name.cs",
@@ -64,7 +64,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Address.cs",
               "DocumentMoniker": "C:\\Users\\aitorcm\\source\\repos\\aitorcm-Semicrol\\Bookify-MilanJovanovic\\Bookify\\Solution1\\Bookify.Domain\\Apartments\\Address.cs",
               "RelativeDocumentMoniker": "Bookify.Domain\\Apartments\\Address.cs",
@@ -94,20 +94,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Apartment.cs",
               "DocumentMoniker": "C:\\Users\\aitorcm\\source\\repos\\aitorcm-Semicrol\\Bookify-MilanJovanovic\\Bookify\\Solution1\\Bookify.Domain\\Apartments\\Apartment.cs",
               "RelativeDocumentMoniker": "Bookify.Domain\\Apartments\\Apartment.cs",
               "ToolTip": "C:\\Users\\aitorcm\\source\\repos\\aitorcm-Semicrol\\Bookify-MilanJovanovic\\Bookify\\Solution1\\Bookify.Domain\\Apartments\\Apartment.cs",
               "RelativeToolTip": "Bookify.Domain\\Apartments\\Apartment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-23T11:11:39.167Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "Entity.cs",
               "DocumentMoniker": "C:\\Users\\aitorcm\\source\\repos\\aitorcm-Semicrol\\Bookify-MilanJovanovic\\Bookify\\Solution1\\Bookify.Domain\\Abstraction\\Entity.cs",
               "RelativeDocumentMoniker": "Bookify.Domain\\Abstraction\\Entity.cs",

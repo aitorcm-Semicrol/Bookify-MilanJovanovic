@@ -17,7 +17,7 @@ public sealed class Apartment : Entity
         Description = description;
         Address = address;
         Price = price;
-        CleaningFee = cleaningFee;
+        CleaningFee = cleaningFee; 
         Amenities = amenities;
     }
 
