@@ -30,10 +30,9 @@ public sealed class User : Entity
         LastName lastName,
         Email email)
     {
-        return new User(
-            id,
-            firstName,
-            lastName,
-            email);
+        var user = new User(id, firstName, lastName, email);
+        user.RaiseDomainEvent(new Events.UserCreatedDomainEvent(user.Id));
+
+        return user;
     }
 }
